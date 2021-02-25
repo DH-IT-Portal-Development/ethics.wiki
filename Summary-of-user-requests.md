@@ -19,7 +19,7 @@ These should be quick to fix, and usually don't need testing.
 * "De deelenemers": extra "die" in wilsonbekwame description
 * "behavioral- and/or reaction time registration": No dash
 * Informed consent pages: Mix of je and u.
-** Only communications to external parties should be in the polite form, otherwise stick to regular form for UU employees.
+* * Only communications to external parties should be in the polite form, otherwise stick to regular form for UU employees.
 * Request for submitters to use a intentionally vague language in the title to not give away information that might influence participants (needs opinions)
 
 

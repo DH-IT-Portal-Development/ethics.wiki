@@ -28,6 +28,7 @@ These are programming errors or unwanted effects of the website logic, and need 
 * Het takenonderzoek en interviews: unparsed HTML
 * Multiple supervisors: "er gaan dingen niet goed", "opeens aanvraag ingediend"
 * In the application process, invalid fields are not saved, for example if a user leaves blank a field previously filled in.
+* Error messages during the application process sometimes appear on the first visit, when the user has not (yet) done anything wrong. After saving, they occasionally appear twice.
 
 
 ### Requested features
@@ -44,3 +45,4 @@ This is a wishlist of features which would improve the effectiveness of the port
 * User-facing method for assigning another (temporary) secretary
 * A user-facing statistics page
 * Mark documents which are unchanged since a previous revision to aid in the review process
+* Recode the downloading of PDF's in a way that is consistent between reviewers and submitters, and provides filename hints

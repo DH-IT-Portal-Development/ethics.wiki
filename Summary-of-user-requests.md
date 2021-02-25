@@ -14,12 +14,12 @@ These should be quick to fix, and usually don't need testing.
 * Types of research: English translations, missing spaces
 * Overview and self-assessment of the entire study: missing translations
 * Study Assessment: Who are the comments for? Make this clearer. Comments are for the FETC and other reviewers.
-* You are trying to change one of your decision, but the assessment period has expired. Decision should be plural
+* "You are trying to change one of your decision, but the assessment period has expired." Decision should be plural
 * First page, uncapitalized U (in Dutch).
 * "De deelenemers": extra "die" in wilsonbekwame description
 * "behavioral- and/or reaction time registration": No dash
 * Informed consent pages: Mix of je and u.
-* * Only communications to external parties should be in the polite form, otherwise stick to regular form for UU employees.
+    * Only communications to external parties should be in the polite form, otherwise stick to regular form for UU employees.
 * Request for submitters to use a intentionally vague language in the title to not give away information that might influence participants (needs opinions)
 
 
@@ -36,12 +36,12 @@ These are programming errors or unwanted effects of the website logic, and need 
 
 ### Requested features
 
-This is a wishlist of features which would improve the effectiveness of the portal and the user experience within it. Of the three categories these are the least pressing but are important nevertheless. These improvements also require extensive testing.
+This is a wishlist of features which would improve the effectiveness of the portal and the user experience within it. Of the three categories these are the least pressing but are important nonetheless. These improvements also require more testing.
 
-* More (preferably all) correspondence should be facilitated through the portal, so that it is recorded and information is not lost in intermediate emails.
-* Searching based on type of research / Full text search
+* More (preferably all) correspondence should be facilitated through the portal, so that it is recorded and information is not lost in intermediate emails. For example by implementing forum-style comments visible to both parties.
+* Searching proposals based on type of research / Full text search
 * Project number for financing should be recorded, as well as the actual financier (rather than just the category such as direct government funding)
-* Automatically send PDF to submitter via E-mail
+* Automatically send PDF to submitter via E-mail on submission
 * Reminders for reviewers
 * Redesign of preassessment process (needs discussion / clear requirements)
 * Assign reviewers 

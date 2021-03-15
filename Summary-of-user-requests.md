@@ -9,17 +9,9 @@ Here I'll describe things to improve on the portal. This includes content update
 
 ### Content updates / typos
 
-These should be quick to fix, and usually don't need testing. Right now everything in this section has been fixed.
+These should be quick to fix, and usually don't need testing.
 
-* Types of research: English translations, missing spaces
-* Overview and self-assessment of the entire study: missing translations
 * Study Assessment: Who are the comments for? Make this clearer. Comments are for the FETC and other reviewers.
-* "You are trying to change one of your decision, but the assessment period has expired." Decision should be plural
-* First page, uncapitalized U (in Dutch).
-* "De deelenemers": extra "die" in wilsonbekwame description
-* "behavioral- and/or reaction time registration": No dash
-* Informed consent pages: Mix of je and u.
-    * Only communications to external parties should be in the polite form, otherwise stick to regular form for UU employees.
 * Request for submitters to use a intentionally vague language in the title to not give away information that might influence participants (needs opinions)
 
 
@@ -27,7 +19,7 @@ These should be quick to fix, and usually don't need testing. Right now everythi
 
 These are programming errors or unwanted effects of the website logic, and need to be fixed. Fixing these can have side effects in other parts of the code so these need to be tested.
 
-* Mails not being sent: Draft application has been submitted. Supervisors don't receive an email when submitting them (although they may be told they will). Some supervisor emails have now been added.
+* Mails not being sent: Draft application has been submitted. Supervisors don't receive an email when submitting them (although they may be told they will). Some (most?) supervisor emails have now been added.
 * Multiple supervisors: "er gaan dingen niet goed", "opeens aanvraag ingediend" (needs clarification/research)
 * In the application process, invalid fields are not saved, for example if a user leaves blank a field previously filled in. (needs refactor)
 * Error messages during the application process sometimes appear on the first visit, when the user has not (yet) done anything wrong. After saving, they occasionally appear twice. (needs refactor)

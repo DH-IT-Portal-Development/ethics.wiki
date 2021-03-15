@@ -25,6 +25,7 @@ These are programming errors or unwanted effects of the website logic, and need 
 * Error messages during the application process sometimes appear on the first visit, when the user has not (yet) done anything wrong. After saving, they occasionally appear twice. (needs refactor)
 * The current foldout detail display is very annoying and doesn't facilitate copying text well.
 * Sometimes multiples of the same email are sent (needs research)
+* Practice proposals don't validate or show errors
 
 
 ### Requested features

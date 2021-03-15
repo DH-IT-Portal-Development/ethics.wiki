@@ -32,6 +32,7 @@ These are programming errors or unwanted effects of the website logic, and need 
 * In the application process, invalid fields are not saved, for example if a user leaves blank a field previously filled in. (needs refactor)
 * Error messages during the application process sometimes appear on the first visit, when the user has not (yet) done anything wrong. After saving, they occasionally appear twice. (needs refactor)
 * The current foldout detail display is very annoying and doesn't facilitate copying text well.
+* Sometimes multiples of the same email are sent (needs research)
 
 
 ### Requested features
@@ -49,3 +50,9 @@ This is a wishlist of features which would improve the effectiveness of the port
 * A user-facing statistics page
 * Mark documents which are unchanged since a previous revision to aid in the review process
 * Recode the downloading of PDF's in a way that is consistent between reviewers and submitters, and provides filename hints
+* A way to hide inactive/abandoned proposals from lists
+* New categories:
+  * Proposals sent back for revision which have not yet been resubmitted
+  * Proposals waiting for decision or review *per route* (long/short)
+  * All *revisions* waiting for decision or review 
+  * These might be best implemented through some kind of advanced search.

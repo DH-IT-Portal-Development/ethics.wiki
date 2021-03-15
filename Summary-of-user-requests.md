@@ -37,9 +37,12 @@ This is a wishlist of features which would improve the effectiveness of the port
 * Automatically send PDF to submitter via E-mail on submission
 * Reminders for reviewers
 * Redesign of preassessment process (needs discussion / clear requirements)
-* Assign reviewers 
+* Redesign of preapproved proposal process (needs discussion / clear requirements)
 * User-facing method for assigning another (temporary) secretary 
 * A user-facing statistics page
+* Review details page should show more info:
+  * If a route has been assigned
+  * Which route has been assigned
 * Mark documents which are unchanged since a previous revision to aid in the review process
 * Recode the downloading of PDF's in a way that is consistent between reviewers and submitters, and provides filename hints
 * A way to hide inactive/abandoned proposals from lists

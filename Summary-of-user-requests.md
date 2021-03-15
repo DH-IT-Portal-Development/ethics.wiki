@@ -19,7 +19,7 @@ These should be quick to fix, and usually don't need testing.
 
 These are programming errors or unwanted effects of the website logic, and need to be fixed. Fixing these can have side effects in other parts of the code so these need to be tested.
 
-* Mails not being sent: Draft application has been submitted. Supervisors don't receive an email when submitting them (although they may be told they will). Some (most?) supervisor emails have now been added.
+* Mails not being sent: Draft application has been submitted. Supervisors don't receive an email when they have a new decision to make.
 * Multiple supervisors: "er gaan dingen niet goed", "opeens aanvraag ingediend" (needs clarification/research)
 * In the application process, invalid fields are not saved, for example if a user leaves blank a field previously filled in. (needs refactor)
 * Error messages during the application process sometimes appear on the first visit, when the user has not (yet) done anything wrong. After saving, they occasionally appear twice. (needs refactor)

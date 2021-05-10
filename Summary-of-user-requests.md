@@ -13,6 +13,7 @@ These should be quick to fix, and usually don't need testing.
 
 * Study Assessment: Who are the comments for? Make this clearer. Comments are for the FETC and other reviewers.
 * Request for submitters to use a intentionally vague language in the title to not give away information that might influence participants (needs opinions)
+* Add title and/or refnum to email asking supervisors for review.
 
 
 ### Bugs

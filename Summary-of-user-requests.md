@@ -24,8 +24,8 @@ These are programming errors or unwanted effects of the website logic, and need 
 * Multiple supervisors: "er gaan dingen niet goed", "opeens aanvraag ingediend" (needs clarification/research)
 * In the application process, invalid fields are not saved, for example if a user leaves blank a field previously filled in. (needs refactor)
 * Error messages during the application process sometimes appear on the first visit, when the user has not (yet) done anything wrong. After saving, they occasionally appear twice. (needs refactor)
-* The current foldout detail display is very annoying and doesn't facilitate copying text well.
-* Sometimes multiples of the same email are sent (needs research)
+* The current foldout detail display is very annoying and doesn't facilitate copying text well. (fixed)
+* Sometimes multiples of the same email are sent (needs research) (can't reproduce)
 * Practice proposals don't validate or show errors: #154 (fixed)
 
 

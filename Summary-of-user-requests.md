@@ -34,7 +34,7 @@ These are programming errors or unwanted effects of the website logic, and need 
 This is a wishlist of features which would improve the effectiveness of the portal and the user experience within it. Of the three categories these are the least pressing but are important nonetheless. These improvements also require more testing.
 
 * More (preferably all) correspondence should be facilitated through the portal, so that it is recorded and information is not lost in intermediate emails. For example by implementing forum-style comments visible to both parties. (needs refactor)
-* Searching proposals based on type of research / Full text search
+* Searching proposals based on type of research / Full text search (somewhat implemented in #195)
 * Project number for financing should be recorded, as well as the actual financier (rather than just the category such as direct government funding) (needs opinions)
 * Automatically send PDF to submitter via E-mail on submission
 * Reminders for reviewers
@@ -46,8 +46,8 @@ This is a wishlist of features which would improve the effectiveness of the port
   * If a route has been assigned
   * Which route has been assigned
 * Mark documents which are unchanged since a previous revision to aid in the review process
-* Recode the downloading of PDF's in a way that is consistent between reviewers and submitters, and provides filename hints
-* A way to hide inactive/abandoned proposals from lists
+* Recode the downloading of PDF's in a way that is consistent between reviewers and submitters, and provides filename hints (done)
+* A way to hide inactive/abandoned proposals from lists (see #198)
 * New categories:
   * Proposals sent back for revision which have not yet been resubmitted
   * Proposals waiting for decision or review *per route* (long/short)

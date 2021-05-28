@@ -53,3 +53,24 @@ This is a wishlist of features which would improve the effectiveness of the port
   * Proposals waiting for decision or review *per route* (long/short)
   * All *revisions* waiting for decision or review 
   * These might be best implemented through some kind of advanced search.
+
+
+Feedback through email to be addressed:
+
+
+
+Nu ik naar de acceptatieversie kijk zie ik nog wat andere dingen:
+
+- Op de ‘register a new study’ pagina staat: “For example: school management,", maar voor TVs en IBs voor de schoolleiding hoef je geen apart traject aan te maken; mogelijkheid om deze documenten in te dienen komen volgens mij automatisch als is aangegeven dat het onderzoek op een school plaatsvindt, toch? Ik denk dat het voorbeeld dus niet klopt. Misschien moeten we hiervan maken:
+
+“For example: children of up to 12 years in schools and teachers who both participate in your research.”
+
+- “All tasks or procedures that a participant completes in a day combined." moet dat niet zijn: “All tasks or procedures that a participant completes combined in a day.”?
+
+- Recruitment, How will the participants be recruited? Er staat 2x ‘This field is required’.
+
+- Bij ‘One or more trajectories’ staan session en task kort omschreven, terwijl bij ‘Task-based research and interviews’ nog een heel verhaal staat. Maar misschien maar laten staan, want legt wel e.e.a. wat meer uit.
+
+- Bij ‘Overview and self-assessment of the entire study’ staat nog iets in het Nederlands: ‘Sessie 1 (totale brutoduur: 15 minuten)’.
+
+- Bij ‘Informed consent forms’ staat: “If needed, you can also upload up to 2 sets of additional forms. These extra fields can be removed by clearing all forms in one section.” Maar ik kan drie sets of additional forms toevoegen? En ik snap niet direct wat je bedoelt met 'clearing all forms in one section’. Wat is een section?
